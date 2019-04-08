@@ -1,14 +1,14 @@
 **Home**
 
-* [About RAI](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki)
-* [Snapshots of software](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Snapshots-of-software)
+* [About the project](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki)
 
-**Understanding the data**
+**About the Medical History Data**
 
-* [Home](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki)
+* [Understanding the data](https://github.com/MicroprocessorX069/Collaborative-Filtering-for-medical-history/wiki/Understanding-the-Data)
+* [Data Analysis](https://github.com/MicroprocessorX069/Collaborative-Filtering-for-medical-history/wiki/Understanding-the-Data)
 
-**Data Analysis**
+**Model**
 
-* [Feature Engineering](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
-* [Feature Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
+* [Approaches](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
+* [Final network pipeline](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
 * [Ground Truth Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Ground-Truth-Analysis)
