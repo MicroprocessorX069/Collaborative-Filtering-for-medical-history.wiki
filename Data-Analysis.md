@@ -38,3 +38,5 @@ This signifies there is the a relation surely.
 > * ## Each parent has a set of children and it is uniquely related to them 
 
 E.g. In H209 H is the parent code and 209 is the child code.
+
+There are 20 unique parent codes in the dataset and each parent has a different set of unique children
