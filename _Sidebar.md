@@ -11,4 +11,3 @@
 
 * [Approaches](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Features-Analysis)
 * [Final network pipeline](https://github.com/MicroprocessorX069/Collaborative-Filtering-for-medical-history/wiki/Deep-Network-Pipeline)
-* [Ground Truth Analysis](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki/Ground-Truth-Analysis)
