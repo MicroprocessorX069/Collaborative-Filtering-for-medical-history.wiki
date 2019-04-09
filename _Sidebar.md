@@ -1,6 +1,6 @@
 **Home**
 
-* [About the project](https://github.com/MicroprocessorX069/Recruitment-Assistance-and-Intelligence--RAI-/wiki)
+* [About the project](https://github.com/MicroprocessorX069/Collaborative-Filtering-for-medical-history/wiki/Collaborative-filtering-and-comorbidity-analysis)
 
 **About the Medical History Data**
 
